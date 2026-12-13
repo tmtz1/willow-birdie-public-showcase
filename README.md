@@ -10,7 +10,7 @@ This index links to usable evidence, measured limitations and project status. It
 
 - **Problem:** inspect an Android package without installing or executing it.
 - **Output:** [synthetic JSON report](https://github.com/tmtz1/apk-sentinel/blob/main/examples/apk-sentinel-sanitized-report.json), [real-world hard cases](https://github.com/tmtz1/apk-sentinel/blob/main/docs/real-world-hard-cases.md).
-- **Status:** public evidence package; consult the [canonical product status](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json) for current availability. This index intentionally does not repeat price or payment network.
+- **Status:** production paid API for authorized, non-confidential APKs; consult the [canonical product status](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json) for current availability. This index intentionally does not repeat price or payment network.
 - **Next useful milestone:** reconcile the deployed paid contract and current operating terms before renewed intake.
 
 ## Research
